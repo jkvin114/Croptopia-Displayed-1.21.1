@@ -1,0 +1,15 @@
+{
+  "block.croptopia_displayed.food_plate": "Food Plate",
+  "block.croptopia_displayed.small_food_plate": "Small Food Plate",
+  "item.croptopia_displayed.tooltip.can_placed_on": "Can be plated on: ",
+  "item.croptopia_displayed.tooltip.displayable": "Can be placed while sneaking",
+  "item.croptopia_displayed.tooltip.from_mod": "Appears in %1$s mod",
+
+
+  "croptopia_displayed.jei.info.foodblockitems": "Food block items can be obtained by breaking placed food blocks with silk touch tools.",
+
+  "croptopia_displayed.jei.info.food_plate": "A decorative item where you can place on finger foods from Croptopia",
+
+  "croptopia_displayed.jei.info.small_food_plate": "A decorative item where you can place on smaller finger foods from Croptopia."
+}
+

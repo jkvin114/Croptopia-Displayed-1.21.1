@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:cake_slice",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "block.croptopia_displayed.food_plate": "Тарелка с едой",
+  "block.croptopia_displayed.small_food_plate": "Маленькая тарелка с едой",
+  "item.croptopia_displayed.tooltip.can_placed_on": "Можно разместить на: ",
+  "item.croptopia_displayed.tooltip.displayable": "Можно разместить крадучись",
+
+  "tag.croptopia_displayed.displayable": "Отображаемое",
+  "tag.croptopia_displayed.plate_displayable": "Отображаемое на тарелке",
+  "tag.croptopia_displayed.small_plate_displayable": "Отображаемое на маленькой тарелке"
+}

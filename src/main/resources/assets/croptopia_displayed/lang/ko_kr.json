@@ -1,0 +1,15 @@
+{
+  "block.croptopia_displayed.food_plate": "음식 접시",
+  "block.croptopia_displayed.small_food_plate": "작은 음식 접시",
+  "item.croptopia_displayed.tooltip.can_placed_on": "설치 가능 블록: ",
+  "item.croptopia_displayed.tooltip.displayable": "웅크린 상태에서 설치 가능",
+  "item.croptopia_displayed.tooltip.from_mod": "%1$s 모드에서 등장",
+
+
+  "croptopia_displayed.jei.info.foodblockitems": "음식 블럭 아이템은 설치한 음식 블럭을 섬세한 손길 인첸트된 도구로 부숴 획득할 수 있습니다.",
+
+  "croptopia_displayed.jei.info.food_plate": "Croptopia의 간식류 음식들을 설치할 수 있는 장식용 아이템입니다",
+
+  "croptopia_displayed.jei.info.small_food_plate": "Croptopia의 작은 간식류 음식들을 설치할 수 있는 장식용 아이템입니다"
+
+}

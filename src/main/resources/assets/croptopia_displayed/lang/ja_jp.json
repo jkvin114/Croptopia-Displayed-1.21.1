@@ -1,0 +1,6 @@
+{
+  "block.croptopia_displayed.food_plate": "お皿",
+  "block.croptopia_displayed.small_food_plate": "小さいお皿",
+  "item.croptopia_displayed.tooltip.can_placed_on": "以下に設置可能: ",
+  "item.croptopia_displayed.tooltip.displayable": "スニーク右クリックで設置可能"
+}

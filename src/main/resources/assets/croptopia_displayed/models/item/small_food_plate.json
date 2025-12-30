@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "croptopia_displayed:item/small_food_plate"
+  }
+}

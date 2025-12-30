@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [{
+    "id": "croptopia_displayed:food_plate",
+    "required": false
+  }]}
