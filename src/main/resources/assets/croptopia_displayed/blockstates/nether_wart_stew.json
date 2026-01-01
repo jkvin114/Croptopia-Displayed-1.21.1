@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/nether_wart_stew"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/nether_wart_stew",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/nether_wart_stew",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/nether_wart_stew",
+   "y": 90
+  }
+ }
+}

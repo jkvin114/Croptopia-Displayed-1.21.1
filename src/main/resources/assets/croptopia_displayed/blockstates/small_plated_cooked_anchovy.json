@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_cooked_anchovy"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_cooked_anchovy",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_cooked_anchovy",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_cooked_anchovy",
+   "y": 90
+  }
+ }
+}

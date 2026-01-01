@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/pineapple_juice"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/pineapple_juice",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/pineapple_juice",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/pineapple_juice",
+   "y": 90
+  }
+ }
+}

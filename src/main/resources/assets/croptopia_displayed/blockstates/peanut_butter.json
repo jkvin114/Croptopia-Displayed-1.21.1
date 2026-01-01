@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/peanut_butter"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/peanut_butter",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/peanut_butter",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/peanut_butter",
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_tres_leche_cake"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_tres_leche_cake",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_tres_leche_cake",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_tres_leche_cake",
+   "y": 90
+  }
+ }
+}

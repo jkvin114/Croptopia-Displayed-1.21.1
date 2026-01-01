@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_eggplant_parmesan"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_eggplant_parmesan",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_eggplant_parmesan",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_eggplant_parmesan",
+   "y": 90
+  }
+ }
+}

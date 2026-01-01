@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_pumpkin_bars"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_pumpkin_bars",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_pumpkin_bars",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_pumpkin_bars",
+   "y": 90
+  }
+ }
+}

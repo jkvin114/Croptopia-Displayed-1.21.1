@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/caesar_salad"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/caesar_salad",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/caesar_salad",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/caesar_salad",
+   "y": 90
+  }
+ }
+}

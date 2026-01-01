@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/saucy_chips"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/saucy_chips",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/saucy_chips",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/saucy_chips",
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_fried_frog_legs"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_fried_frog_legs",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_fried_frog_legs",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_fried_frog_legs",
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_apple_pie"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_apple_pie",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_apple_pie",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_apple_pie",
+   "y": 90
+  }
+ }
+}

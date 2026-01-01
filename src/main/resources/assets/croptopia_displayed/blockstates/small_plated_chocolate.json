@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_chocolate"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_chocolate",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_chocolate",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_chocolate",
+   "y": 90
+  }
+ }
+}

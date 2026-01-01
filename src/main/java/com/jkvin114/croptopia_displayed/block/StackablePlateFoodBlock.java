@@ -15,7 +15,7 @@ public class StackablePlateFoodBlock extends AbstractStackablePlatedFoodBlock{
     private final int maxStacks;
     public StackablePlateFoodBlock(BlockBehaviour.Properties props,int stacks) {
         super(props);
-        if (stacks <= 0 || stacks > 10) throw new IllegalArgumentException("Stack size should be between 1 and 10");
+        if (stacks <= 0 || stacks > 7) throw new IllegalArgumentException("Stack size should be between 1 and 7");
         maxStacks = stacks;
     }
 

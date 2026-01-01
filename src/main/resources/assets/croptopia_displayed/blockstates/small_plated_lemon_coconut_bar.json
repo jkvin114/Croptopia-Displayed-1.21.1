@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/small_plated_lemon_coconut_bar"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/small_plated_lemon_coconut_bar",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/small_plated_lemon_coconut_bar",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/small_plated_lemon_coconut_bar",
+   "y": 90
+  }
+ }
+}

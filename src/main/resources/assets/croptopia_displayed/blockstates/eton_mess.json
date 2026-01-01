@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/eton_mess"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/eton_mess",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/eton_mess",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/eton_mess",
+   "y": 90
+  }
+ }
+}

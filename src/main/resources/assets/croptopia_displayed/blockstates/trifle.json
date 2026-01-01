@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "croptopia_displayed:block/trifle"
+  },
+  "facing=south": {
+   "model": "croptopia_displayed:block/trifle",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "croptopia_displayed:block/trifle",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "croptopia_displayed:block/trifle",
+   "y": 90
+  }
+ }
+}

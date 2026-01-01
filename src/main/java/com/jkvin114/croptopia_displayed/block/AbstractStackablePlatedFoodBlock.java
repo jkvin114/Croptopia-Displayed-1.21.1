@@ -27,7 +27,7 @@ public abstract class AbstractStackablePlatedFoodBlock extends AbstractItemBlock
 
     public AbstractStackablePlatedFoodBlock(BlockBehaviour.Properties props) {
         super(props);
-        this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(STACKS, 6));
+        this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(STACKS, 7));
     }
 
     public BlockState getStateFrom(BlockState plate,Direction direction,int count) {
